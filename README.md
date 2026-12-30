@@ -1,5 +1,7 @@
 # calibre-mcp
 
+![A bookworm in a miner's helmet lights up an open page between towering book spines](https://raw.githubusercontent.com/trieloff/calibre-mcp/main/docs/hero.webp)
+
 A Model Context Protocol (MCP) server for searching and reading books from your Calibre ebook library.
 
 ## Features
